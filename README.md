@@ -8,6 +8,11 @@ Die API wird nach dem Prinzip **Contract first** entwickelt: Die Schnittstelle i
 `src/main/resources/api.yaml` (OpenAPI) beschrieben, daraus erzeugt der
 OpenAPI-Generator beim Build die Interfaces und Modellklassen.
 
+## Dokumente
+
+- [DBeOnTime – Milestones und User Stories](docs/DBeOnTime_Milestones_und_User_Stories_Yannick.pdf)
+  (Portfolio, Rolle Product Owner)
+
 ## Technik
 
 - Java 25, Spring Boot 4
@@ -28,6 +33,7 @@ src/test/java/de/yannick/demoApp/
   TodoApiImplTest.java               Unit-Tests (Mockito)
   TodoIntegrationTests.java          Integrationstests (@SpringBootTest + MockMvc)
 .github/workflows/build.yml          GitHub Action: Build und Tests bei jedem Push
+docs/                                Portfolio-Dokumente
 ```
 
 Die generierten Klassen (`de.yannick.demoApp.api`, `de.yannick.demoApp.model`)
